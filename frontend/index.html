@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yash Bhingarde | IT Engineer Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="90">
+
+    <nav class="navbar navbar-expand-lg fixed-top shadow-sm py-3 bg-white">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4 text-gradient" href="#home"><i
+                    class="fa-solid fa-code me-2"></i>YashPortfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center gap-2">
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <button id="theme-toggle" class="btn btn-sm rounded-pill px-3 shadow-sm btn-outline-dark">
+                            🌙 Dark Mode
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section d-flex align-items-center position-relative overflow-hidden"
+        data-aos="zoom-out" data-aos-duration="1200"
+        style="padding: 160px 0 100px 0; background: linear-gradient(135deg, rgba(248,249,250,1) 0%, rgba(241,243,245,1) 100%);">
+
+        <div class="position-absolute top-0 start-0 translate-middle bg-primary opacity-10 rounded-circle"
+            style="width: 400px; height: 400px; filter: blur(80px);"></div>
+        <div class="position-absolute bottom-0 end-0 bg-success opacity-10 rounded-circle"
+            style="width: 300px; height: 300px; filter: blur(60px); transform: translate(30%, 30%);"></div>
+
+        <div class="container text-center position-relative" style="z-index: 2;">
+            <div class="welcome-badge mb-4 shadow-sm d-inline-block px-4 py-2 rounded-pill bg-white text-primary fw-bold border border-light"
+                data-aos="fade-down" data-aos-delay="200" style="letter-spacing: 0.5px;">
+                👋 Welcome to my digital space
+            </div>
+
+            <h1 class="display-2 fw-extrabold mb-3 text-dark fw-bold" data-aos="zoom-in" data-aos-delay="400"
+                style="letter-spacing: -1px;">
+                Hi, I'm <span class="text-gradient"
+                    style="background: linear-gradient(45deg, #3b82f6, #10b981); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Yash
+                    Bhingarde</span>
+            </h1>
+
+            <h3 class="display-6 mb-4 text-dark" data-aos="fade-up" data-aos-delay="600">
+                I am a <span class="text-primary fw-bold">IT Engineer</span> &
+                <span class="text-gradient fw-bold"
+                    style="background: linear-gradient(45deg, #8b5cf6, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Full
+                    Stack Developer</span>
+            </h3>
+
+            <p class="lead text-muted mx-auto mb-5" style="max-width: 750px; font-size: 1.15rem; line-height: 1.8;"
+                data-aos="fade-up" data-aos-delay="800">
+                I craft high-performance, secure backend architectures and exceptional digital experiences. Specializing
+                in robust server solutions with <span class="text-primary fw-semibold">Python & Django</span>, and
+                scalable database schemas that turn complex problems into seamless software.
+            </p>
+
+            <div class="d-flex flex-wrap justify-content-center gap-3 mb-5" data-aos="fade-up" data-aos-delay="1000">
+                <div class="tech-pill shadow-sm bg-white px-4 py-2 rounded-pill border border-light fw-medium"
+                    style="transition: transform 0.3s ease;"><i class="fa-brands fa-python text-primary me-2"></i>
+                    Python</div>
+                <div class="tech-pill shadow-sm bg-white px-4 py-2 rounded-pill border border-light fw-medium"
+                    style="transition: transform 0.3s ease;"><i class="fa-solid fa-cubes text-success me-2"></i> Django
+                </div>
+                <div class="tech-pill shadow-sm bg-white px-4 py-2 rounded-pill border border-light fw-medium"
+                    style="transition: transform 0.3s ease;"><i class="fa-solid fa-database text-warning me-2"></i>
+                    MySQL</div>
+                <div class="tech-pill shadow-sm bg-white px-4 py-2 rounded-pill border border-light fw-medium"
+                    style="transition: transform 0.3s ease;"><i class="fa-brands fa-js-square text-warning me-2"></i>
+                    JavaScript</div>
+                <div class="tech-pill shadow-sm bg-white px-4 py-2 rounded-pill border border-light fw-medium"
+                    style="transition: transform 0.3s ease;"><i class="fa-brands fa-bootstrap text-purple me-2"
+                        style="color: #7952b3;"></i> Bootstrap 5</div>
+            </div>
+
+            <div class="d-flex flex-wrap justify-content-center gap-3 mb-5" data-aos="zoom-in" data-aos-delay="1200">
+                <a href="Yash Bhingarde Software Developer Updated.pdf" class="btn btn-gradient btn-lg px-4 py-3 shadow fw-bold rounded-3 text-white"
+                    style="background: linear-gradient(135deg, #3b82f6 0%, #10b981 100%); border: none;"><i
+                        class="fa-solid fa-download me-2"></i>Download Resume</a>
+                <a href="#contact" class="btn btn-outline-dark btn-lg px-4 py-3 fw-bold rounded-3">Let's Connect <i
+                        class="fa-solid fa-arrow-right ms-2"></i></a>
+            </div>
+
+            <div class="row g-3 justify-content-center mx-auto pt-4 border-top border-light" style="max-width: 650px;"
+                data-aos="fade-up" data-aos-delay="1300">
+                <div class="col-4 border-end border-light">
+                    <span class="fs-4">⚙️</span>
+                    <h6 class="fw-bold text-dark mb-1 mt-1">Backend Architect</h6>
+                    <small class="text-muted d-block" style="font-size: 0.75rem; line-height: 1.2;">Scalable APIs &
+                        Logic</small>
+                </div>
+                <div class="col-4 border-end border-light">
+                    <span class="fs-4">🗄️</span>
+                    <h6 class="fw-bold text-success mb-1 mt-1">DB Optimization</h6>
+                    <small class="text-muted d-block" style="font-size: 0.75rem; line-height: 1.2;">Complex MySQL
+                        ORM</small>
+                </div>
+                <div class="col-4">
+                    <span class="fs-4">🛡️</span>
+                    <h6 class="fw-bold text-primary mb-1 mt-1">Secure & Clean Code</h6>
+                    <small class="text-muted d-block" style="font-size: 0.75rem; line-height: 1.2;">Robust Security
+                        Protocols</small>
+                </div>
+            </div>
+            <div class="d-flex justify-content-center gap-4 mt-5" data-aos="fade-up" data-aos-delay="1400">
+                <a href="https://github.com/Ybhingarde" class="social-icon-btn text-secondary fs-4" style="transition: color 0.3s;"><i
+                        class="fa-brands fa-github"></i></a>
+                <a href="http://www.linkedin.com/in/ybhingarde" class="social-icon-btn text-secondary fs-4" style="transition: color 0.3s;"><i
+                        class="fa-brands fa-linkedin"></i></a>
+                <a href="yashbhingarde3@gmail.com" class="social-icon-btn text-secondary fs-4" style="transition: color 0.3s;"><i
+                        class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-5 bg-light" data-aos="fade-up" data-aos-duration="1000">
+        <div class="container mt-4 mb-5">
+            <div class="row g-5 align-items-center">
+
+                <div class="col-lg-7" data-aos="fade-right" data-aos-delay="200">
+                    <div class="card border-0 shadow-sm p-4 p-lg-5 rounded-4 h-100 bg-white">
+
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="bg-primary text-white rounded p-2 me-3 shadow-sm">
+                                <i class="fa-solid fa-rocket fs-5"></i>
+                            </div>
+                            <h3 class="fw-bold mb-0">My Journey</h3>
+                        </div>
+
+                        <p class="text-muted" style="text-align: justify; line-height: 1.8; font-size: 1.05rem;">
+                            Hello! I'm <span class="fw-bold" style="color: #4f46e5;">Yash Bhingarde</span>, a passionate
+                            and driven final-year <span class="fw-bold" style="color: #9333ea;">IT Engineering</span>
+                            student. My journey into the world of technology began with a simple curiosity about how
+                            backend architectures and databases power modern applications, which has now blossomed into
+                            a deep passion for creating innovative digital solutions.
+                        </p>
+
+                        <p class="text-muted" style="text-align: justify; line-height: 1.8; font-size: 1.05rem;">
+                            As a <span class="fw-bold text-success">Full Stack Developer</span> with hands-on experience
+                            in backend engineering, I specialize in <span class="fw-bold" style="color: #2563eb;">Python
+                                and Django</span>. I focus on building scalable server-side logic, optimizing MySQL
+                            queries, and delivering seamless user experiences through clean code.
+                        </p>
+
+                        <p class="text-muted" style="text-align: justify; line-height: 1.8; font-size: 1.05rem;">
+                            Currently in my final year, I'm actively integrating <span class="fw-bold text-warning">AI
+                                and Computer Vision</span> into my projects. Whether I'm tackling complex databases or
+                            exploring new web technologies, I'm excited about the future of software development and
+                            eager to build systems that make a real impact.
+                        </p>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-5" data-aos="fade-left" data-aos-delay="400">
+                    <div class="baap-dev-container">
+
+                        <div class="blob blob-1"></div>
+                        <div class="blob blob-2"></div>
+
+                        <div class="glass-terminal shadow-lg">
+
+                            <div class="terminal-header d-flex align-items-center px-3 py-2">
+                                <div class="mac-dot mac-red"></div>
+                                <div class="mac-dot mac-yellow"></div>
+                                <div class="mac-dot mac-green"></div>
+                                <span class="ms-3 text-muted small fw-semibold font-monospace"
+                                    style="letter-spacing: 0.5px;">developer_profile.py</span>
+                            </div>
+
+                            <div class="terminal-body p-4 text-start font-monospace text-light">
+                                <div class="code-line"><span class="code-keyword">class</span> <span
+                                        class="code-class">IT_Engineer</span>:</div>
+                                <div class="code-line ps-4"><span class="code-keyword">def</span> <span
+                                        class="code-func">__init__</span>(<span class="code-arg">self</span>):</div>
+                                <div class="code-line ps-5"><span class="code-arg">self</span>.name = <span
+                                        class="code-string">"Yash Bhingarde"</span></div>
+                                <div class="code-line ps-5"><span class="code-arg">self</span>.role = <span
+                                        class="code-string">"Full Stack Developer"</span></div>
+                                <div class="code-line ps-5"><span class="code-arg">self</span>.stack = [<span
+                                        class="code-string">"Python"</span>, <span class="code-string">"Django"</span>,
+                                    <span class="code-string">"MySQL"</span>, <span class="code-string">"AI"</span>]
+                                </div>
+
+                                <div class="code-line mt-3 ps-4"><span class="code-keyword">def</span> <span
+                                        class="code-func">build_future</span>(<span class="code-arg">self</span>):</div>
+                                <div class="code-line ps-5"><span class="code-keyword">return</span> <span
+                                        class="code-string">"Scalable & Secure Systems"</span></div>
+
+                                <div class="code-line mt-4"><span class="code-comment"># System ready. Executing
+                                        protocol...</span> <span class="blinking-cursor">|</span></div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    </section>
+    <h3 class="text-center fw-bold mt-5 mb-4" data-aos="zoom-in">My Journey in Numbers</h3>
+    <div class="row g-4 text-center mb-5">
+        <div class="col-md-3 col-sm-6" data-aos="flip-left" data-aos-delay="100">
+            <div class="card custom-card p-4 border-top border-primary border-4">
+                <i class="fa-solid fa-graduation-cap text-primary fs-3 mb-2"></i>
+                <h3 class="fw-bold mb-1 text-dark">Final Year</h3>
+                <p class="text-muted mb-0">IT Engineering</p>
+            </div>
+        </div>
+        <div class="col-md-3 col-sm-6" data-aos="flip-left" data-aos-delay="200">
+            <div class="card custom-card p-4 border-top border-success border-4">
+                <i class="fa-solid fa-circle-check text-success fs-3 mb-2"></i>
+                <h3 class="fw-bold mb-1 text-dark">5+</h3>
+                <p class="text-muted mb-0">Projects Completed</p>
+            </div>
+        </div>
+        <div class="col-md-3 col-sm-6" data-aos="flip-left" data-aos-delay="300">
+            <div class="card custom-card p-4 border-top border-warning border-4">
+                <i class="fa-solid fa-code text-warning fs-3 mb-2"></i>
+                <h3 class="fw-bold mb-1 text-dark">10+</h3>
+                <p class="text-muted mb-0">Technologies Mastered</p>
+            </div>
+        </div>
+        <div class="col-md-3 col-sm-6" data-aos="flip-left" data-aos-delay="400">
+            <div class="card custom-card p-4 border-top border-info border-4">
+                <i class="fa-solid fa-clock text-info fs-3 mb-2"></i>
+                <h3 class="fw-bold mb-1 text-dark">500+</h3>
+                <p class="text-muted mb-0">Hours of Coding</p>
+            </div>
+        </div>
+    </div>
+
+    <h3 class="text-center fw-bold mt-5 mb-4" data-aos="zoom-in">What Drives Me</h3>
+    <div class="row g-4 text-center mb-5">
+        <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="100">
+            <div class="card custom-card p-4 h-100">
+                <i class="fa-solid fa-brain fs-2 mb-3" style="color: #8b5cf6;"></i>
+                <h5 class="fw-bold text-dark">Problem Solver</h5>
+                <p class="text-muted small">I love tackling complex database constraints and optimizing API performance
+                    with persistent effort.</p>
+            </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="200">
+            <div class="card custom-card p-4 h-100">
+                <i class="fa-solid fa-lightbulb text-warning fs-2 mb-3"></i>
+                <h5 class="fw-bold text-dark">Continuous Learner</h5>
+                <p class="text-muted small">Always eager to learn new design methodologies and stay updated with the
+                    latest updates in Django REST framework.</p>
+            </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="300">
+            <div class="card custom-card p-4 h-100">
+                <i class="fa-solid fa-users text-primary fs-2 mb-3"></i>
+                <h5 class="fw-bold text-dark">Team Collaborator</h5>
+                <p class="text-muted small">Strong believer in writing documentation-first code so that team
+                    collaboration stays seamless.</p>
+            </div>
+        </div>
+    </div>
+
+    <h3 class="text-center fw-bold mt-5 mb-4" data-aos="zoom-in">Technologies & Skills</h3>
+    <div class="row g-4 mb-5">
+        <div class="col-md-6" data-aos="fade-right" data-aos-delay="100">
+            <div class="card custom-card p-3">
+                <div class="d-flex justify-content-between mb-1 fw-semibold">
+                    <span><i class="fa-brands fa-html5 text-danger me-2"></i>HTML5</span>
+                    <span>95%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 95%"></div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="card custom-card p-3">
+                <div class="d-flex justify-content-between mb-1 fw-semibold">
+                    <span><i class="fa-brands fa-css3-alt text-primary me-2"></i>CSS3</span>
+                    <span>90%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 90%"></div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6" data-aos="fade-right" data-aos-delay="300">
+            <div class="card custom-card p-3">
+                <div class="d-flex justify-content-between mb-1 fw-semibold">
+                    <span><i class="fa-brands fa-js text-warning me-2"></i>JavaScript</span>
+                    <span>85%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 85%"></div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="card custom-card p-3">
+                <div class="d-flex justify-content-between mb-1 fw-semibold">
+                    <span><i class="fa-brands fa-css3-alt text-primary me-2"></i>MySQL</span>
+                    <span>92%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 92%"></div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6" data-aos="fade-left" data-aos-delay="400">
+            <div class="card custom-card p-3">
+                <div class="d-flex justify-content-between mb-1 fw-semibold">
+                    <span><i class="fa-solid fa-cubes text-success me-2"></i>Django Framework</span>
+                    <span>88%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 88%"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h3 class="text-center fw-bold mt-5 mb-4" data-aos="zoom-in">My Expertise</h3>
+
+    <div class="row g-4 justify-content-center">
+
+        <div class="col-md-6" data-aos="zoom-in-right" data-aos-delay="100">
+            <div class="card custom-card p-4 h-100">
+                <h5 class="fw-bold text-primary"><i class="fa-solid fa-palette me-2"></i>Frontend Development</h5>
+                <p class="text-muted small">Creating responsive and interactive user interfaces.</p>
+                <div class="d-flex flex-wrap gap-2 mt-2">
+                    <span class="badge bg-light text-dark border">HTML5</span>
+                    <span class="badge bg-light text-dark border">CSS3</span>
+                    <span class="badge bg-light text-dark border">Bootstrap 5</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6" data-aos="zoom-in-left" data-aos-delay="200">
+            <div class="card custom-card p-4 h-100">
+                <h5 class="fw-bold text-success"><i class="fa-solid fa-server me-2"></i>Backend Development</h5>
+                <p class="text-muted small">Building scalable server-side systems and APIs.</p>
+                <div class="d-flex flex-wrap gap-2 mt-2">
+                    <span class="badge bg-light text-dark border">Python</span>
+                    <span class="badge bg-light text-dark border">Django</span>
+                    <span class="badge bg-light text-dark border">REST APIs</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6" data-aos="zoom-in-up" data-aos-delay="300">
+            <div class="card custom-card p-4 h-100">
+                <h5 class="fw-bold text-warning" style="color: #d97706 !important;"><i
+                        class="fa-solid fa-database me-2"></i>Database & Tools</h5>
+                <p class="text-muted small">Designing schemas, optimizing subqueries, and managing data integrity.</p>
+                <div class="d-flex flex-wrap gap-2 mt-2">
+                    <span class="badge bg-light text-dark border">MySQL / SQLite</span>
+                    <span class="badge bg-light text-dark border">SQL Subqueries & Unions</span>
+                    <span class="badge bg-light text-dark border">Git & Postman</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    </div>
+    </section>
+
+    <section id="projects" class="py-5" data-aos="zoom-in-up" data-aos-duration="1000">
+        <div class="container mt-4">
+            <div class="text-center mb-5">
+                <span class="welcome-badge mb-2">🚀 My Portfolio Work</span>
+                <h2 class="text-center fw-bold display-5">My Projects</h2>
+            </div>
+            <div class="row g-4" id="projects-container">
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5" data-aos="fade-up" data-aos-duration="1000">
+        <div class="container mt-4 mb-5">
+            <div class="text-center mb-5">
+                <span class="welcome-badge mb-2">💬 Ready to bring ideas to life?</span>
+                <h2 class="fw-bold display-5">Let's <span class="text-gradient">Create Magic</span> Together</h2>
+            </div>
+
+            <div class="row g-5 justify-content-center">
+                <div class="col-lg-4" data-aos="fade-right" data-aos-delay="200">
+                    <div class="d-flex flex-column gap-3">
+                        
+                        <div class="card custom-card p-3 d-flex flex-row align-items-center gap-3">
+                            <div class="p-3 bg-light rounded-3 text-primary"><i class="fa-solid fa-envelope fs-4"></i></div>
+                            <div>
+                                <h6 class="fw-bold mb-0 text-dark">Email</h6>
+                                <p class="text-muted small mb-0">yashbhingarde3@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <a href="https://wa.me/919325099752?text=Hi%20Yash,%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect!" target="_blank" class="text-decoration-none">
+                            <div class="card custom-card p-3 d-flex flex-row align-items-center gap-3 hover-lift-card" style="border: 1px solid rgba(37, 211, 102, 0.2);">
+                                <div class="p-3 bg-light rounded-3" style="color: #25D366;"><i class="fa-brands fa-whatsapp fs-4"></i></div>
+                                <div>
+                                    <h6 class="fw-bold mb-0 text-dark">WhatsApp</h6>
+                                    <p class="text-muted small mb-0">+91 9325099752</p>
+                                </div>
+                            </div>
+                        </a>
+
+                        <div class="card custom-card p-3 d-flex flex-row align-items-center gap-3">
+                            <div class="p-3 bg-light rounded-3 text-danger"><i class="fa-solid fa-location-dot fs-4"></i></div>
+                            <div>
+                                <h6 class="fw-bold mb-0 text-dark">Location</h6>
+                                <p class="text-muted small mb-0">Ratnagiri, Mumbai, 400033</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-7" data-aos="fade-left" data-aos-delay="400">
+                    <div class="card custom-card p-4">
+                        <form id="contact-form">
+                            <input type="hidden" name="access_key" value="9ee08ada-fc7a-4c2e-a58e-5ea30bf84e11">
+                            
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold small text-dark">Full Name *</label>
+                                <input type="text" name="name" class="form-control p-3 rounded-3" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold small text-dark">Email Address *</label>
+                                <input type="email" name="email" class="form-control p-3 rounded-3" placeholder="Enter your email address" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold small text-dark">Message *</label>
+                                <textarea name="message" class="form-control p-3 rounded-3" rows="4" placeholder="Tell me about your project..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-gradient btn-lg w-100 py-3 fw-bold">Send Message <i class="fa-solid fa-paper-plane ms-2"></i></button>
+                            
+                            <div id="form-status" class="mt-3 text-center fw-bold"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-bg text-dark pt-5 pb-4 border-top overflow-hidden">
+        <div class="container text-center text-md-start">
+            <div class="row text-center text-md-start">
+
+                <div class="col-md-4 col-lg-4 col-xl-3 mx-auto mt-3" data-aos="fade-right" data-aos-duration="800">
+                    <h5 class="fw-bold text-gradient mb-4"><i class="fa-solid fa-code me-2"></i>YashPortfolio</h5>
+                    <p class="text-muted small" style="line-height: 1.6;">
+                        Final-year IT Engineering student building secure, scalable backend architectures and seamless
+                        digital experiences.
+                    </p>
+                    <div class="mt-4">
+                        <a href="https://github.com/Ybhingarde" class="btn btn-outline-dark btn-sm rounded-circle me-2 social-footer-icon"
+                            data-aos="zoom-in" data-aos-delay="200"><i class="fa-brands fa-github"></i></a>
+                        <a href="http://www.linkedin.com/in/ybhingarde" class="btn btn-outline-dark btn-sm rounded-circle me-2 social-footer-icon"
+                            data-aos="zoom-in" data-aos-delay="300"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#" class="btn btn-outline-dark btn-sm rounded-circle me-2 social-footer-icon"
+                            data-aos="zoom-in" data-aos-delay="400"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3" data-aos="fade-up" data-aos-delay="200"
+                    data-aos-duration="800">
+                    <h6 class="text-uppercase mb-4 fw-bold text-dark">Quick Links</h6>
+                    <p class="mb-2"><a href="#home" class="text-muted text-decoration-none footer-link">Home</a></p>
+                    <p class="mb-2"><a href="#about" class="text-muted text-decoration-none footer-link">About Me</a>
+                    </p>
+                    <p class="mb-2"><a href="#projects" class="text-muted text-decoration-none footer-link">Projects</a>
+                    </p>
+                    <p class="mb-2"><a href="#contact" class="text-muted text-decoration-none footer-link">Contact</a>
+                    </p>
+                </div>
+
+                <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3" data-aos="fade-left" data-aos-delay="400"
+                    data-aos-duration="800">
+                    <h6 class="text-uppercase mb-4 fw-bold text-dark">Get In Touch</h6>
+                    <p class="text-muted small mb-2"><i class="fas fa-envelope me-2 text-primary"></i>
+                        yashbhingarde3@gmail.com</p>
+                    <p class="text-muted small mb-2"><i class="fas fa-location-dot me-2 text-success"></i> Ratnagiri,
+                        Mumbai, 400033</p>
+                    <p class="text-muted small mb-2"><i class="fas fa-clock me-2 text-warning"></i> Response Time: 24-48
+                        hours</p>
+                </div>
+
+            </div>
+
+            <hr class="mb-4 mt-4 border-secondary" data-aos="zoom-in" data-aos-delay="500">
+
+            <div class="row align-items-center" data-aos="fade-up" data-aos-delay="600" data-aos-duration="800">
+                <div class="col-md-7 col-lg-8 text-center text-md-start">
+                    <p class="text-muted small mb-0">© 2026 YashPortfolio. All rights reserved. ❤️ Developed by <span
+                            class="text-dark fw-semibold">Yash Bhingarde</span></p>
+                </div>
+                <div class="col-md-5 col-lg-4 text-center text-md-end mt-3 mt-md-0">
+                    <a href="#home"
+                        class="btn btn-gradient btn-sm px-3 py-2 rounded-pill shadow-sm text-decoration-none">
+                        Back to Top <i class="fa-solid fa-arrow-up ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
