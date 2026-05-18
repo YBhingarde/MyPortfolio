@@ -367,3 +367,31 @@ body, .card, .navbar, .btn, section, input, textarea {
     color: #e2e8f0 !important;
     border-color: #475569 !important;
 }
+html, body {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+#home, .hero-section {
+    overflow: hidden !important;
+    max-width: 100% !important;
+}
+
+@media (max-width: 991px) {
+    .glass-terminal {
+        max-width: 100% !important; 
+        width: 100% !important;
+        margin: 0 auto !important;
+    }
+    
+    .baap-dev-container {
+        max-width: 100% !important;
+        overflow: hidden !important;
+        padding: 0 10px !important;
+    }
+
+   
+    .blob {
+        display: none !important; 
+    }
+}
