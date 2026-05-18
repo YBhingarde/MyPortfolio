@@ -142,12 +142,12 @@ body, .card, .navbar, .btn, section, input, textarea {
 
 /* Footer background adaptive colors */
 .footer-bg {
-    background-color: #f8fafc !important; /* लाईट मोडमध्ये हलका सुंदर पांढरा/राखाडी */
+    background-color: #f8fafc !important; 
     border-color: #e2e8f0 !important;
 }
 
 [data-bs-theme="dark"] .footer-bg {
-    background-color: #0f172a !important; /* डार्क मोडमध्ये प्रीमियम डार्क */
+    background-color: #0f172a !important; 
     border-color: #1e2937 !important;
 }
 
@@ -156,7 +156,7 @@ body, .card, .navbar, .btn, section, input, textarea {
     color: #1a202c !important;
 }
 [data-bs-theme="dark"] .text-dark {
-    color: #f7fafc !important; /* डार्क मोडमध्ये सर्व हेडिंग्स पांढरे होतील */
+    color: #f7fafc !important; 
 }
 
 .social-footer-icon {
@@ -184,7 +184,7 @@ body, .card, .navbar, .btn, section, input, textarea {
 }
 
 /* ==========================================
-   BAAP LEVEL: 3D FLOATING GLASS TERMINAL
+   LEVEL: 3D FLOATING GLASS TERMINAL
    ========================================== */
 .baap-dev-container {
     position: relative;
@@ -213,13 +213,12 @@ body, .card, .navbar, .btn, section, input, textarea {
 /* Glassmorphism Terminal Window */
 .glass-terminal {
     position: relative;
-    background: rgba(15, 23, 42, 0.85); /* Deep Slate Blue */
+    background: rgba(15, 23, 42, 0.85); 
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 12px;
     z-index: 10;
-    /* 3D Float Effect */
     transform: rotateY(-8deg) rotateX(5deg);
     animation: floatTerminal 6s ease-in-out infinite;
     box-shadow: -15px 20px 40px rgba(0, 0, 0, 0.4);
@@ -253,12 +252,12 @@ body, .card, .navbar, .btn, section, input, textarea {
 }
 
 .code-line { margin-bottom: 2px; }
-.code-keyword { color: #ff7b72; font-weight: bold; } /* Red */
-.code-class { color: #d2a8ff; font-weight: bold; } /* Purple */
-.code-func { color: #d2a8ff; } /* Purple */
-.code-arg { color: #79c0ff; } /* Blue */
-.code-string { color: #a5d6ff; } /* Light Blue */
-.code-comment { color: #8b949e; font-style: italic; } /* Grey */
+.code-keyword { color: #ff7b72; font-weight: bold; } 
+.code-class { color: #d2a8ff; font-weight: bold; } 
+.code-func { color: #d2a8ff; } 
+.code-arg { color: #79c0ff; } 
+.code-string { color: #a5d6ff; } 
+.code-comment { color: #8b949e; font-style: italic; } 
 
 /* Blinking Text Cursor */
 .blinking-cursor {
@@ -273,30 +272,30 @@ body, .card, .navbar, .btn, section, input, textarea {
    NAVBAR & FOOTER LINKS HOVER ANIMATION 
    ========================================== */
 
-/* Navbar Links (वरचा मेनू) */
+/* Navbar Links */
 .nav-link {
     position: relative;
     font-weight: 600;
-    padding-bottom: 5px !important; /* लाईनसाठी थोडी जागा */
+    padding-bottom: 5px !important; 
 }
 
 .nav-link::after {
     content: '';
     position: absolute;
     width: 0;
-    height: 3px; /* लाईनची जाडी */
+    height: 3px; 
     bottom: 0;
     left: 0;
-    background: linear-gradient(90deg, #3b82f6, #8b5cf6); /* प्रीमियम ग्रेडियंट कलर */
-    transition: width 0.3s ease-in-out; /* ॲनिमेशनचा स्पीड */
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6); 
+    transition: width 0.3s ease-in-out;
     border-radius: 5px;
 }
 
 .nav-link:hover::after {
-    width: 100%; /* माऊस नेल्यावर लाईन १००% मोठी होईल */
+    width: 100%;
 }
 
-/* Footer Links (खालचा मेनू) */
+/* Footer Links */
 .footer-link {
     position: relative;
     display: inline-block;
@@ -309,38 +308,36 @@ body, .card, .navbar, .btn, section, input, textarea {
     height: 2px;
     bottom: -2px;
     left: 0;
-    background-color: #3b82f6; /* फुटरसाठी निळा रंग */
+    background-color: #3b82f6; 
     transition: width 0.3s ease-in-out;
 }
 
 .footer-link:hover::after {
     width: 100%;
 }
+
 .footer-link:hover {
-    padding-left: 0px !important; /* जुना इफेक्ट कॅन्सल करण्यासाठी */
-}
+    padding-left: 0px !important; 
+} /* <--- इथे ब्रॅकेट बंद केला! एरर फिक्स 👍 */
+
 /* ==========================================
    MASTER DARK MODE FIX (Force Override)
    ========================================== */
 
-/* १. मेन बॅकग्राउंड आणि टेक्स्ट */
 [data-bs-theme="dark"] body {
-    background-color: #0f172a !important; /* डार्क निळा/काळा रंग */
+    background-color: #0f172a !important; 
     color: #e2e8f0 !important;
 }
 
-/* २. जिद्दी bg-white आणि bg-light ला डार्क करणे */
 [data-bs-theme="dark"] .bg-white, 
 [data-bs-theme="dark"] .bg-light {
     background-color: #1e293b !important;
 }
 
-/* ३. जिद्दी text-dark ला पांढरा करणे (जेणेकरून डार्क मोडमध्ये वाचता येईल) */
 [data-bs-theme="dark"] .text-dark {
     color: #f8fafc !important;
 }
 
-/* ४. Custom Cards आणि Footer फिक्स */
 [data-bs-theme="dark"] .custom-card, 
 [data-bs-theme="dark"] .card {
     background-color: #1e293b !important;
@@ -349,11 +346,10 @@ body, .card, .navbar, .btn, section, input, textarea {
 }
 
 [data-bs-theme="dark"] .footer-bg {
-    background-color: #0b0f19 !important; /* फुटरसाठी थोडा वेगळा डार्क */
+    background-color: #0b0f19 !important; 
     border-top: 1px solid #1e293b !important;
 }
 
-/* ५. Contact Form मधील Inputs फिक्स */
 [data-bs-theme="dark"] .form-control {
     background-color: #0f172a !important;
     border: 1px solid #334155 !important;
@@ -366,7 +362,6 @@ body, .card, .navbar, .btn, section, input, textarea {
     color: #cbd5e1 !important;
 }
 
-/* ६. छोटे Badges (Skills) फिक्स */
 [data-bs-theme="dark"] .badge.bg-light {
     background-color: #334155 !important;
     color: #e2e8f0 !important;

@@ -1,4 +1,4 @@
-// १. प्रोजेक्ट्सचा खरा आणि एकदम प्रोफेशनल डेटा
+
 const projectsData = [
     {
         title: "Secure E-Voting System",
@@ -12,30 +12,30 @@ const projectsData = [
         description: "A voice-controlled AI assistant automating daily tasks through natural speech commands. Implemented real-time audio-to-text (SpeechRecognition) and text-to-speech (pyttsx3) for web browsing and deep OS-level automation.",
         tech_stack: "Python, AI/ML, OS Modules",
         github: "https://github.com/YBhingarde/ultron-voice-assistant-python.git",
-        live: "" // याला लाईव्ह लिंक नाहीये म्हणून रिकामं ठेवलंय
+        live: "" 
     },
     {
         title: "College DBMS & Dashboard",
         description: "A comprehensive full-stack application managing college records. Features an interactive statistics dashboard, robust CRUD operations for students/faculty, and a daily attendance system with duplicate-prevention mechanism.",
         tech_stack: "Python, Django, SQLite, Bootstrap 5",
-        github: "#", // इथे तू नंतर कॉलेज प्रोजेक्टची गिटहब लिंक टाकू शकतोस
+        github: "https://github.com/YBhingarde/college-management-system.git", 
         live: ""
     }
 ];
 
 const container = document.getElementById('projects-container');
 
-// २. प्रोजेक्ट्स कार्ड्स बनवणारे फंक्शन (GitHub आणि Live बटन्स सह)
+
 function loadLocalProjects() {
     container.innerHTML = '';
     
     projectsData.forEach(project => {
-        // Tech stack चे सुंदर badges
+        // Tech stack badges
         const techs = project.tech_stack.split(',').map(tech => 
             `<span class="badge bg-light text-dark border me-1 mb-2">${tech.trim()}</span>`
         ).join('');
 
-        // बटन्स बनवण्याचे लॉजिक
+        
         let actionButtons = '';
         if (project.github && project.github !== "") {
             actionButtons += `<a href="${project.github}" target="_blank" class="btn btn-outline-dark btn-sm me-2 fw-semibold"><i class="fa-brands fa-github me-1"></i> GitHub</a>`;
@@ -68,14 +68,14 @@ function loadLocalProjects() {
     });
 }
 
-// पेज लोड झाल्यावर प्रोजेक्ट्स दाखवणे
+
 loadLocalProjects();
 
 
 
 
 
-// AOS Animation लायब्ररी सुरू करणे
+// AOS Animation 
 AOS.init({
     once: false,
     mirror: true
@@ -87,26 +87,25 @@ const formStatus = document.getElementById('form-status');
 
 if(contactForm) {
     contactForm.addEventListener('submit', async function(e) {
-        e.preventDefault(); // हे पेज रिफ्रेश होण्यापासून थांबवतं!
-
-        // बटन दाबताच 'Sending...' मेसेज दाखवणे
+        e.preventDefault(); 
+        // 'Sending...' 
         formStatus.innerHTML = '<span class="text-primary fw-semibold">Sending your message...</span>';
 
         const formData = new FormData(contactForm);
 
         try {
-            // Web3Forms च्या API ला बॅकग्राउंड मधून डेटा पाठवणे
+            // Web3Forms API 
             const response = await fetch('https://api.web3forms.com/submit', {
                 method: 'POST',
                 body: formData
             });
 
             if (response.ok) {
-                // सक्सेस झाल्यावर हिरवा मेसेज दाखवणे आणि फॉर्म रिकामा करणे
+                
                 formStatus.innerHTML = '<span class="text-success fw-semibold"><i class="fa-solid fa-circle-check"></i> Message sent successfully! I will get back to you soon.</span>';
                 contactForm.reset();
                 
-                // ५ सेकंदांनंतर तो मेसेज गायब करणे (एकदम प्रो लेव्हल!)
+               
                 setTimeout(() => {
                     formStatus.innerHTML = '';
                 }, 5000);
@@ -124,9 +123,7 @@ if(contactForm) {
 // ==========================================
 const themeToggleBtn = document.getElementById('theme-toggle');
 const themeIcon = document.getElementById('theme-icon');
-const htmlElement = document.documentElement; // <html> टॅग घेतो
-
-// १. पेज लोड झाल्यावर चेक करणे की आधी डार्क मोड चालू होता का?
+const htmlElement = document.documentElement; 
 const savedTheme = localStorage.getItem('portfolio_theme');
 
 if (savedTheme) {
@@ -134,22 +131,22 @@ if (savedTheme) {
     updateIcon(savedTheme);
 }
 
-// २. बटनावर क्लिक केल्यावर काय व्हायला पाहिजे?
+
 if(themeToggleBtn) {
     themeToggleBtn.addEventListener('click', () => {
         const currentTheme = htmlElement.getAttribute('data-bs-theme');
         const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
         
-        // थीम बदलणे आणि सेव्ह करणे
+        
         htmlElement.setAttribute('data-bs-theme', newTheme);
         localStorage.setItem('portfolio_theme', newTheme);
         
-        // आयकॉन बदलणे
+        
         updateIcon(newTheme);
     });
 }
 
-// ३. चंद्राला सूर्यामध्ये आणि सूर्याला चंद्रामध्ये बदलणारे फंक्शन
+
 function updateIcon(theme) {
     if(themeIcon) {
         if (theme === 'dark') {
