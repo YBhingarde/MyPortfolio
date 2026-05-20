@@ -118,47 +118,60 @@ if(contactForm) {
         }
     });
 }
-// ==========================================
-// DARK MODE TOGGLE LOGIC
-// ==========================================
+/* =========================================
+   Smart Dark Mode Toggle (Theme + Icon + Text)
+   ========================================= */
 const themeToggleBtn = document.getElementById('theme-toggle');
-const themeIcon = document.getElementById('theme-icon');
-const htmlElement = document.documentElement; 
-const savedTheme = localStorage.getItem('portfolio_theme');
+const htmlElement = document.documentElement; // Targets the root <html> tag
 
-if (savedTheme) {
-    htmlElement.setAttribute('data-bs-theme', savedTheme);
-    updateIcon(savedTheme);
-}
+themeToggleBtn.addEventListener('click', function () {
+    // Get the current active theme
+    const currentTheme = htmlElement.getAttribute('data-bs-theme');
 
-
-if(themeToggleBtn) {
-    themeToggleBtn.addEventListener('click', () => {
-        const currentTheme = htmlElement.getAttribute('data-bs-theme');
-        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-        
-        
-        htmlElement.setAttribute('data-bs-theme', newTheme);
-        localStorage.setItem('portfolio_theme', newTheme);
-        
-        
-        updateIcon(newTheme);
-    });
-}
-
-
-function updateIcon(theme) {
-    if(themeIcon) {
-        if (theme === 'dark') {
-            themeIcon.classList.remove('fa-moon', 'text-dark');
-            themeIcon.classList.add('fa-sun', 'text-warning'); // डार्क मोडमध्ये पिवळा सूर्य
-            themeToggleBtn.classList.remove('btn-light');
-            themeToggleBtn.classList.add('btn-dark', 'border-secondary');
-        } else {
-            themeIcon.classList.remove('fa-sun', 'text-warning');
-            themeIcon.classList.add('fa-moon', 'text-dark'); // लाईट मोडमध्ये काळा चंद्र
-            themeToggleBtn.classList.remove('btn-dark', 'border-secondary');
-            themeToggleBtn.classList.add('btn-light');
-        }
+    if (currentTheme === 'dark') {
+        // If current theme is dark, switch to light mode
+        htmlElement.setAttribute('data-bs-theme', 'light');
+        themeToggleBtn.innerHTML = '🌙 Dark Mode'; // Update icon and text for Light Mode
+        themeToggleBtn.classList.replace('btn-outline-light', 'btn-outline-dark'); // Adjust button border color
+    } else {
+        // If current theme is light, switch to dark mode
+        htmlElement.setAttribute('data-bs-theme', 'dark');
+        themeToggleBtn.innerHTML = '☀️ Light Mode'; // Update icon and text for Dark Mode
+        themeToggleBtn.classList.replace('btn-outline-dark', 'btn-outline-light'); // Adjust button border color
     }
-}
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+    const skills = document.querySelectorAll('.circular-skill');
+
+    const animateSkill = (skill) => {
+        const circle = skill.querySelector('.progress-circle');
+        const percent = skill.getAttribute('data-percent');
+        
+        // Calculate the length for the specific percentage (314 is the full circumference)
+        const length = (percent / 100) * 314;
+        
+        // Apply animation
+        circle.style.strokeDasharray = `${length} 314`;
+    };
+
+    // Trigger on Scroll
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                animateSkill(entry.target);
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.5 });
+
+    skills.forEach(skill => {
+        observer.observe(skill);
+        // Trigger on Hover
+        skill.addEventListener('mouseenter', () => animateSkill(skill));
+        // Reset when mouse leaves (optional)
+        skill.addEventListener('mouseleave', () => {
+            skill.querySelector('.progress-circle').style.strokeDasharray = '0 314';
+        });
+    });
+});

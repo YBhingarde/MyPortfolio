@@ -183,90 +183,6 @@ body, .card, .navbar, .btn, section, input, textarea {
     transform: scale(1.1);
 }
 
-/* ==========================================
-   LEVEL: 3D FLOATING GLASS TERMINAL
-   ========================================== */
-.baap-dev-container {
-    position: relative;
-    width: 100%;
-    max-width: 450px;
-    margin: 0 auto;
-    perspective: 1000px;
-}
-
-/* Glowing Neon Blobs Background */
-.blob {
-    position: absolute;
-    border-radius: 50%;
-    filter: blur(50px);
-    opacity: 0.6;
-    animation: blobFlow 8s infinite alternate ease-in-out;
-}
-.blob-1 { width: 250px; height: 250px; background: #3b82f6; top: -30px; left: -20px; z-index: 0; }
-.blob-2 { width: 220px; height: 220px; background: #8b5cf6; bottom: -30px; right: -20px; animation-delay: -4s; z-index: 0; }
-
-@keyframes blobFlow {
-    0% { transform: translate(0, 0) scale(1); }
-    100% { transform: translate(30px, 30px) scale(1.1); }
-}
-
-/* Glassmorphism Terminal Window */
-.glass-terminal {
-    position: relative;
-    background: rgba(15, 23, 42, 0.85); 
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    border-radius: 12px;
-    z-index: 10;
-    transform: rotateY(-8deg) rotateX(5deg);
-    animation: floatTerminal 6s ease-in-out infinite;
-    box-shadow: -15px 20px 40px rgba(0, 0, 0, 0.4);
-}
-
-@keyframes floatTerminal {
-    0%, 100% { transform: translateY(0px) rotateY(-8deg) rotateX(5deg); }
-    50% { transform: translateY(-15px) rotateY(-3deg) rotateX(3deg); box-shadow: -10px 30px 50px rgba(0, 0, 0, 0.5); }
-}
-
-/* MacOS Terminal Header */
-.terminal-header {
-    background: rgba(0, 0, 0, 0.5);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-}
-
-.mac-dot {
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    margin-right: 7px;
-}
-.mac-red { background: #ff5f56; }
-.mac-yellow { background: #ffbd2e; }
-.mac-green { background: #27c93f; }
-
-/* Code Syntax Highlighting (Python Theme) */
-.terminal-body {
-    font-size: 0.95rem;
-    line-height: 1.7;
-}
-
-.code-line { margin-bottom: 2px; }
-.code-keyword { color: #ff7b72; font-weight: bold; } 
-.code-class { color: #d2a8ff; font-weight: bold; } 
-.code-func { color: #d2a8ff; } 
-.code-arg { color: #79c0ff; } 
-.code-string { color: #a5d6ff; } 
-.code-comment { color: #8b949e; font-style: italic; } 
-
-/* Blinking Text Cursor */
-.blinking-cursor {
-    font-weight: bold;
-    color: #ffffff;
-    animation: blink 1s step-end infinite;
-}
-
-@keyframes blink { 50% { opacity: 0; } }
 
 /* ==========================================
    NAVBAR & FOOTER LINKS HOVER ANIMATION 
@@ -394,4 +310,386 @@ html, body {
     .blob {
         display: none !important; 
     }
+}
+/* photo effect */
+.glowing-wrapper {
+    position: relative;
+    display: inline-block;
+    border-radius: 50%;
+    padding: 6px; 
+    background: linear-gradient(45deg, #00f2fe, #bc13fe); /* फोटोच्या बाहेरील निळा आणि पर्पल रंग */
+    box-shadow: 0 0 25px rgba(0, 242, 254, 0.6), 0 0 40px rgba(188, 19, 254, 0.4);
+    transition: transform 0.3s ease;
+}
+.glowing-wrapper:hover {
+    transform: scale(1.05); 
+}
+.glowing-wrapper img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #ffffff; 
+}
+@media (max-width: 768px) {
+    .glowing-wrapper img {
+        width: 220px;
+        height: 220px;
+    }
+}
+
+/* Outer glowing frame wrapper */
+.journey-frame {
+    position: relative;
+    width: 320px; 
+    height: 320px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    margin-top: 10px;
+    padding: 8px; /* Thickness of the glowing animated border */
+    box-shadow: 0 0 25px rgba(0, 242, 254, 0.6), 0 0 45px rgba(188, 19, 254, 0.5);
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+    z-index: 1;
+}
+
+/* Hover effect to slightly enlarge the frame */
+.journey-frame:hover {
+    transform: scale(1.03); 
+}
+
+/* The rotating and color-changing glowing border (Pseudo-element) */
+/* This spins in the background while the photo stays still */
+.journey-frame::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(from 0deg, #ff0055, #00f2fe, #bc13fe, #ffaa00, #ff0055);
+    animation: spinAndChangeColor 3s linear infinite;
+    z-index: -1; /* Puts the rotating gradient behind the image */
+}
+
+/* Animation for spinning the border and changing colors smoothly */
+@keyframes spinAndChangeColor {
+    0% {
+        transform: rotate(0deg);
+        filter: hue-rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+        filter: hue-rotate(360deg); /* This shifts the colors automatically */
+    }
+}
+
+/* Inner container to hold the image perfectly and block the background */
+.journey-content {
+    background-color: #ffffff; /* Inner white background */
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+    z-index: 2; /* Keeps image above the rotating background */
+}
+
+/* Profile picture styling - perfectly fitted inside the circle */
+.journey-content img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Fills the circle without stretching the image */
+    object-position: top center; /* Keeps the face/head in the visible area */
+    border-radius: 50%;
+    border: 4px solid #ffffff; /* Inner white border around the image */
+}
+
+/* Responsive sizing for mobile devices */
+@media (max-width: 768px) {
+    .journey-frame {
+        width: 250px;
+        height: 250px;
+    }
+}
+
+.circular-skill {
+    text-align: center;
+    margin: 20px 0;
+    cursor: pointer;
+    transition: transform 0.4s ease-in-out;
+}
+
+.circular-skill:hover {
+    transform: scale(1.1);
+}
+
+.circle-container {
+    position: relative;
+    display: inline-block;
+    width: 120px;
+    height: 120px;
+}
+
+.circle-container svg {
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg); /* Start from the top */
+}
+
+.bg-circle {
+    fill: none;
+    stroke: #e9ecef;
+    stroke-width: 8;
+}
+
+.progress-circle {
+    fill: none;
+    stroke: #00d2ff;
+    stroke-width: 8;
+    stroke-linecap: round;
+    /* We will set the dasharray via JS to control the length */
+    stroke-dasharray: 0 314; 
+    transition: stroke-dasharray 2.5s ease-out; /* Smooth animation */
+    filter: drop-shadow(0 0 8px #00d2ff);
+}
+.skill-percent {
+    position: absolute;
+    top: 50%;         /* Move to vertical center */
+    left: 50%;        /* Move to horizontal center */
+    transform: translate(-50%, -50%); /* Precisely center it */
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #333333;
+    pointer-events: none; /* Prevents text from interfering with hover */
+}
+
+/* =========================================
+   Projects Section Unique Floating Background
+   ========================================= */
+
+#projects {
+    background-color: #f8f9fa; 
+}
+
+
+.project-bg-animation {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 1; 
+    pointer-events: none; 
+}
+
+
+.particle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.5;
+    animation: floatParticles infinite alternate ease-in-out;
+}
+
+.particle-1 {
+    width: 400px;
+    height: 400px;
+    top: -10%;
+    left: -10%;
+    background: linear-gradient(45deg, #3b82f6, #8b5cf6);
+    animation-duration: 12s;
+}
+
+
+.particle-2 {
+    width: 500px;
+    height: 500px;
+    bottom: -15%;
+    right: -10%;
+    background: linear-gradient(45deg, #10b981, #3b82f6);
+    animation-duration: 15s;
+    animation-direction: alternate-reverse;
+}
+
+
+.particle-3 {
+    width: 350px;
+    height: 350px;
+    top: 30%;
+    left: 35%;
+    background: linear-gradient(45deg, #ec4899, #8b5cf6);
+    animation-duration: 18s;
+}
+
+
+@keyframes floatParticles {
+    0% { 
+        transform: translateY(0) translateX(0) scale(1); 
+    }
+    50% { 
+        transform: translateY(-40px) translateX(40px) scale(1.1); 
+    }
+    100% { 
+        transform: translateY(30px) translateX(-30px) scale(0.9); 
+    }
+}
+/* =========================================
+   Project Cards - Premium Inner Effects
+   ========================================= */
+
+/* 1. Glassmorphism Effect:*/
+#projects-container .custom-card {
+    position: relative;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.85) !important; 
+    backdrop-filter: blur(12px); 
+    border: 1px solid rgba(255, 255, 255, 0.6) !important; 
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    z-index: 1;
+}
+
+/* 2. Hover Lift: */
+#projects-container .custom-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(59, 130, 246, 0.15) !important;
+}
+
+/* 3. Shine Animation  */
+#projects-container .custom-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -150%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.8) 50%, rgba(255,255,255,0) 100%);
+    transform: skewX(-25deg);
+    transition: all 0.7s ease;
+    z-index: 0;
+    pointer-events: none; 
+}
+
+
+#projects-container .custom-card:hover::before {
+    left: 150%;
+}
+
+
+#projects-container .custom-card:hover .card-title {
+    background: linear-gradient(45deg, #3b82f6, #bc13fe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+}
+
+#projects-container .card-body {
+    position: relative;
+    z-index: 2;
+}
+/* =========================================
+   Premium Micro-Interactions (The Final Polish)
+   ========================================= */
+
+/* 1. Custom Scrollbar: 
+   Default boring browser scrollbar is replaced with a gradient matching your theme */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #f8f9fa; 
+}
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #3b82f6, #bc13fe);
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #10b981, #3b82f6);
+}
+
+/* 2. Custom Text Selection: 
+   When user selects/highlights any text, it turns vibrant purple instead of standard blue */
+::selection {
+    background-color: #bc13fe;
+    color: #ffffff;
+}
+
+/* 3. Breathing Glow Effect (Pulse) on Gradient Buttons:
+   Makes your "Download Resume" and "Send Message" buttons look alive! */
+.btn-gradient {
+    position: relative;
+    animation: pulseButton 2s infinite;
+}
+@keyframes pulseButton {
+    0% { 
+        box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.7); 
+    }
+    70% { 
+        box-shadow: 0 0 0 15px rgba(59, 130, 246, 0); 
+    }
+    100% { 
+        box-shadow: 0 0 0 0 rgba(59, 130, 246, 0); 
+    }
+}
+
+/* 4. Smooth Anchor Scrolling: 
+   Makes the page slide down smoothly when clicking Navbar links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* =========================================
+   Perfect Dark Mode Overrides
+   ========================================= */
+
+/* 1. Change the main body and background colors */
+[data-bs-theme="dark"] body {
+    background-color: #0f172a !important; /* Deep dark blue/gray */
+    color: #e2e8f0 !important; /* Light gray text */
+}
+
+/* 2. Update Hero Section background gradient for dark mode */
+[data-bs-theme="dark"] .hero-section,
+[data-bs-theme="dark"] #projects {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%) !important;
+}
+
+/* 3. Convert all white/light backgrounds to dark cards */
+[data-bs-theme="dark"] .navbar,
+[data-bs-theme="dark"] .bg-white,
+[data-bs-theme="dark"] .bg-light,
+[data-bs-theme="dark"] .custom-card,
+[data-bs-theme="dark"] .journey-content,
+[data-bs-theme="dark"] .navbar-collapse.show {
+    background-color: #1e293b !important; /* Dark card color */
+    color: #e2e8f0 !important;
+    border-color: #334155 !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* 4. Fix text colors (Change black text to white in dark mode) */
+[data-bs-theme="dark"] .text-dark {
+    color: #f8fafc !important; /* Pure white text */
+}
+
+/* 5. Adjust muted text for better visibility in dark mode */
+[data-bs-theme="dark"] .text-muted {
+    color: #94a3b8 !important; /* Brighter gray for readability */
+}
+
+/* 6. Fix circular progress inner background */
+[data-bs-theme="dark"] .circular-progress::before {
+    background-color: #1e293b !important;
+}
+
+/* 7. Ensure project cards remain readable */
+[data-bs-theme="dark"] #projects-container .custom-card {
+    background: rgba(30, 41, 59, 0.85) !important; /* Transparent dark glass */
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
 }
